@@ -6,7 +6,8 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "django>=6.1",
-    "django-taggit>=7.0.0"
+    "django-taggit>=7.0.0",
+    "Markdown>=3.11"
     "python-decouple>=3.8",
 ]
 
