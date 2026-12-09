@@ -1,0 +1,9 @@
+[project]
+name = "Bookmarks by Example"
+version = "0.1.0"
+description = "Project created following the Django By Example 5 (Antonio Mele) through the chapters 4~7."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.1",
+]
