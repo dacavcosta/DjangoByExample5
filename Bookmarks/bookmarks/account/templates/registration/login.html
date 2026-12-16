@@ -26,4 +26,17 @@
       </a>
     </p>
   </div>
+  <div class="social">
+    <ul>
+      <li class="google">
+        <form action="{% url "social:begin" "google-oauth2" %}" method="post">
+          {% csrf_token %}
+          <button type="submit">Sign in with Google</button>
+        </form>
+        {% comment %} <a href="{% url "social:begin" "google-oauth2" %}">
+          Sign in with Google
+        </a> {% endcomment %}
+      </li>
+    </ul>
+  </div>
 {% endblock %}
