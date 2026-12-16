@@ -6,7 +6,7 @@ from django.shortcuts import render
 
 from .forms import (
     LoginForm, 
-    userRegistrationForm,
+    UserRegistrationForm,
     UserEditForm,
     ProfileEditForm
 )
@@ -23,7 +23,7 @@ def dashboard(request):
 
 def register(request):
     if request.method == "POST":
-        user_form =userRegistrationForm(request.POST)
+        user_form =UserRegistrationForm(request.POST)
         if user_form.is_valid():
             new_user = user_form.save(commit=False)
             new_user.set_password(
